@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.StylishApp" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.StylishApp" parent="Base.Theme.StylishApp" />
+  rf
+
+    <style name="Theme.StylishApp.NoActionBar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- inherits same colors but no action bar -->
+    </style>
+
+</resources>

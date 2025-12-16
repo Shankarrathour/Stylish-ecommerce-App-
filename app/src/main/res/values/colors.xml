@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pink_main">#FF4B6A</color>
+    <color name="text_gray">#777777</color>
+    <color name="border_gray">#DDDDDD</color>
+    <color name="red_selected">#FF0000</color> <color name="black_unselected">#6A6A6A</color>
+</resources>

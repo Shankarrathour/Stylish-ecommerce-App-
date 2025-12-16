@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "431196457700",
+    "project_id": "stylishapp-aa31d",
+    "storage_bucket": "stylishapp-aa31d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431196457700:android:308f230458b3620f587af1",
+        "android_client_info": {
+          "package_name": "com.example.stylishapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "431196457700-8opggl9gifnu47sqe5i6vc3bgr77e76c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.stylishapp",
+            "certificate_hash": "329a7d05bca10cc7385f10ad6ce66d258adb3a59"
+          }
+        },
+        {
+          "client_id": "431196457700-gvn9v4qvobpon83qlg9s2kredgatjvup.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsh1OFe9XB7DmPirK0XV_ige75mYE6e8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "431196457700-gvn9v4qvobpon83qlg9s2kredgatjvup.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

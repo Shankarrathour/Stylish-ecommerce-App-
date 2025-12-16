@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">StylishApp</string>
+    <string name="welcome">Welcome</string>
+    <string name="back">Back!</string>
+    <string name="register_text">
+        <string name="default_web_client_id">YOUR_WEB_CLIENT_ID_HERE</string>
+        <string name="img_top">Top banner</string>
+    <string name="img_search">Search banner</string>
+    <string name="img_feature">Feature banner</string>
+    <string name="img_fashion">Fashion banner</string>
+    <string name="img_discount">Discount banner</string>
+    By clicking the <font color='#FF5722'>Register</font> button, you agree to the public offer
+</string>
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID</string>
+
+</resources>
